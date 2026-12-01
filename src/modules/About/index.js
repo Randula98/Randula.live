@@ -4,7 +4,7 @@ import React from 'react'
 import dp from './dp.png'
 
 const about = "Software Engineer with nearly 3 years of experience designing and building scalable web applications, backend services, and cloud-based solutions. Experienced across the full software development lifecycle, with a strong foundation in problem-solving, system design, and delivering high-quality, maintainable code. Passionate about learning new technologies, adapting to evolving challenges, and selecting the right tools for each project rather than being confined to a specific technology stack. Committed to continuous improvement, collaboration, and building software that creates meaningful value."
-const link = "https://drive.google.com/file/d/1nYPwepStHnmx2a6MatIhEzjOg6ILbpPA/view?usp=sharing"
+const link = "https://drive.google.com/file/d/1mwXQu0KtV6iiYLkeuxV_BU60bxrqdDGU/view?usp=sharing"
 export default function About() {
 
     return (

@@ -1,4 +1,5 @@
 import React from "react";
+import { TicTacToe } from "../../components";
 
 const interests = [
     "🏋️ Working Out",
@@ -53,6 +54,7 @@ export default function Beyond({ mode }) {
                         </span>
                     ))}
                 </div>
+                <TicTacToe />
             </div>
         </section>
     );
